@@ -61,6 +61,11 @@ Desarrollador Fullstack con fuerte orientación hacia el **Frontend Moderno**, a
 
 ## ⭐ Proyectos Destacados
 
+### 🎮 [DlockPedia: estadísticas y wiki de Deadlock](https://dlockpedia.com)
+Web publicada de estadísticas, builds y wiki del juego Deadlock, en 11 idiomas y con unas 3.000 páginas. Es un sitio estático: los datos se descargan, se validan y se publican solos cada 6 horas con GitHub Actions. Tiene mapa interactivo, planificador de líneas y buscador de jugadores. La probé con tests unitarios y de navegador y con Lighthouse (98–100 en casi todas las páginas), y la preparé para SEO y analítica con consentimiento.
+*   **Tecnologías:** Astro, Preact, TypeScript, Tailwind CSS, Cloudflare Pages, GitHub Actions, Vitest y Playwright.
+*   [Ver la web](https://dlockpedia.com) · *el código está en un repositorio privado.*
+
 ### 🍽️ [Gestor de Reservas para Restaurante](https://github.com/robertbrito1/reservas)
 App que desarrollé para el bar donde trabajaba como alternativa a un software de pago (unos 100 €/mes). Mapa de mesas por zona y turno, reservas de grupo, control para no reservar dos veces la misma mesa y exportación del listado a PDF para los camareros.
 *   **Tecnologías:** Python, Django, PostgreSQL, ReportLab, Bootstrap · desplegada en Vercel.
